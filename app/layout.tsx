@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Razeen Ali", url: "https://razeenali.com" }],
   creator: "Razeen Ali",
   publisher: "Razeen Ali",
-  metadataBase: new URL("https://pdfsplitter.filezap.dev"),
+  metadataBase: new URL("https://pdfsplitter.razeenali.app"),
   robots: {
     index: true,
     follow: true,
@@ -103,7 +103,7 @@ const jsonLd = {
   "@type": "WebApplication",
   name: "PDF Chapter Splitter",
   description: "Free online tool to split PDF by chapters and extract specific sections. 100% client-side processing for privacy.",
-  url: "https://pdfsplitter.filezap.dev",
+  url: "https://pdfsplitter.razeenali.app",
   applicationCategory: "UtilitiesApplication",
   operatingSystem: "Any",
   browserRequirements: "Requires JavaScript",
@@ -132,7 +132,7 @@ const jsonLd = {
     "Keyboard navigation support",
     "Auto-detect chapter structure",
   ],
-  screenshot: "https://pdfsplitter.filezap.dev/image2.png",
+  screenshot: "https://pdfsplitter.razeenali.app/image2.png",
   softwareVersion: "1.0.0",
 };
 

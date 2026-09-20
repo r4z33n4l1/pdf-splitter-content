@@ -38,7 +38,7 @@
 
 ![PDF Chapter Splitter Screenshot](public/image2.png)
 
-Try it live: [pdfsplitter.filezap.dev](https://pdfsplitter.filezap.dev)
+Try it live: [pdfsplitter.razeenali.app](https://pdfsplitter.razeenali.app)
 
 ## 🚀 Installation
 

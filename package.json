@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@vercel/analytics": "^1.5.0",
-    "next": "16.0.7",
+    "next": "16.0.10",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^5.4.394",
     "react": "19.2.0",

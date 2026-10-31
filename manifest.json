@@ -1,0 +1,47 @@
+{
+  "project": "r4z33n4l1/pdf-splitter-content",
+  "snapshot_date": "2026-10-31",
+  "repository": "r4z33n4l1/pdf-splitter-content",
+  "backups": [
+    {
+      "ref": "refs/tags/local-backup/2026-10-31/working-b2e5726816ec-82aa1a3f",
+      "sha": "82aa1a3f547ca24ea682ead659f80327a3d1e7fb",
+      "kind": "snapshot",
+      "snapshot_id": "b2e5726816ec",
+      "source_ref": null,
+      "stash_index": null,
+      "verified": true
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "b2e5726816ec",
+      "kind": "working",
+      "source_sha": "bd19c83494097dbe084ea5880ded5134b2959675",
+      "commit": "82aa1a3f547ca24ea682ead659f80327a3d1e7fb",
+      "included_files": 24,
+      "bytes": 1687049,
+      "excluded": [],
+      "secret_findings": [],
+      "saved_ref": "refs/tags/local-backup/2026-10-31/working-b2e5726816ec-82aa1a3f"
+    }
+  ],
+  "local_checkouts": [
+    {
+      "branch": "main",
+      "source_commit": "71a011a665e83ac4693aec52bfaae3f53a0ae9e7",
+      "source_branch_state": "behind",
+      "file_status_verified": true,
+      "changes": []
+    },
+    {
+      "branch": "main",
+      "source_commit": "bd19c83494097dbe084ea5880ded5134b2959675",
+      "source_branch_state": "identical",
+      "file_status_verified": false,
+      "changes": []
+    }
+  ],
+  "history_withheld": [],
+  "history_bundle": null
+}
